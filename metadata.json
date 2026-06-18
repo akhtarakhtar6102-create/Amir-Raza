@@ -1,0 +1,6 @@
+{
+  "name": "Daily Routine",
+  "description": "An elegant, distraction-free routine tracker designed to cultivate long-term habits, monitor daily completion streaks, and organize your day by Morning, Afternoon, and Evening rituals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
